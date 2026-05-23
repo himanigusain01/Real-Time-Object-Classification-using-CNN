@@ -70,7 +70,7 @@ Green = correct prediction, Red = wrong prediction. The model correctly identifi
 
 ## Project Structure
 ```
-Assignment/
+real-time-digit-classifier/
 ├── training.ipynb          # Training notebook (full pipeline)
 ├── main.py                 # Real-time webcam inference
 ├── requirements.txt        # Python dependencies
